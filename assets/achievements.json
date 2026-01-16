@@ -1,0 +1,30 @@
+[
+  {
+    "id": "first_blood",
+    "name": "First Blood",
+    "description": "Kill your first enemy",
+    "conditionType": "ENEMY_KILLED",
+    "targetValue": 1
+  },
+  {
+    "id": "hunter",
+    "name": "Hunter",
+    "description": "Kill 5 enemies in one game",
+    "conditionType": "ENEMY_KILLED",
+    "targetValue": 5
+  },
+  {
+    "id": "rich",
+    "name": "Rich",
+    "description": "Reach 300 Score",
+    "conditionType": "SCORE_CHANGED",
+    "targetValue": 300
+  },
+  {
+    "id": "survivor_2",
+    "name": "Survivor",
+    "description": "Reach Survival Wave 2",
+    "conditionType": "LEVEL_CHANGED",
+    "targetValue": 2
+  }
+]

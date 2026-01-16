@@ -46,9 +46,16 @@ allprojects {
     }
 }
 
-project(":desktop") {
-    apply plugin: "java-library"
+task copyAssets(type: Copy) {
+    from "${project(":core").projectDir}/assets"
+    into "${project(":desktop").projectDir}/assets"
+    doLast {
+        println "✓ Assets 文件已复制到 desktop/assets"
+    }
+}
 
+project(":desktop") {
+    apply plugin:"java-library"
 
     dependencies {
         implementation project(":core")
@@ -57,11 +64,14 @@ project(":desktop") {
         api "com.badlogicgames.gdx:gdx-freetype-platform:$gdxVersion:natives-desktop"
         implementation "games.spooky.gdx:gdx-nativefilechooser-desktop-lwjgl:$gdxNativefilechooserVersion"
     }
+
+    copyAssets.dependsOn {
+        project(":core").tasks.getByName("assemble")
+    }
 }
 
 project(":core") {
     apply plugin: "java-library"
-
 
     dependencies {
         api "com.badlogicgames.gdx:gdx:$gdxVersion"

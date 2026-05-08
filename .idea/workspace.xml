@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b76ed264-9d3f-4ea2-b666-810c11c99304" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/screens/ShopScreen.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/ui/AchievementToast.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/utils/InventoryManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/jarRepositories.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/runConfigurations/Run_Game.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/background.mp3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/basictiles.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/maps/level-1.properties" beforeDir="false" afterPath="$PROJECT_DIR$/assets/maps/level-1.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/maps/level-2.properties" beforeDir="false" afterPath="$PROJECT_DIR$/assets/maps/level-2.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/maps/level-3.properties" beforeDir="false" afterPath="$PROJECT_DIR$/assets/maps/level-3.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/maps/level-4.properties" beforeDir="false" afterPath="$PROJECT_DIR$/assets/maps/level-4.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/maps/level-5.properties" beforeDir="false" afterPath="$PROJECT_DIR$/assets/maps/level-5.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/Framework/ChasingEnemy.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/Framework/ChasingEnemy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/Framework/Enemy.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/Framework/Enemy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/Framework/EvadeEnemy.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/Framework/EvadeEnemy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/Framework/Maze.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/Framework/Maze.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/Framework/MazeLoader.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/Framework/MazeLoader.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/Framework/Object.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/Framework/Object.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/Framework/PatrolEnemy.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/Framework/PatrolEnemy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/Framework/Player.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/Framework/Player.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/MazeRunnerGame.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/MazeRunnerGame.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/game/GameController.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/game/GameController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/game/GameState.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/game/GameState.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/game/MazeGenerator.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/game/MazeGenerator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/screens/AchievementsScreen.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/screens/AchievementsScreen.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/screens/GameOverScreen.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/screens/GameOverScreen.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/screens/GameScreen.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/screens/GameScreen.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/screens/HighScoreScreen.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/screens/HighScoreScreen.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/screens/MenuScreen.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/screens/MenuScreen.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/screens/SettingsScreen.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/screens/SettingsScreen.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/screens/SkillTreeScreen.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/screens/SkillTreeScreen.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/screens/VictoryScreen.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/screens/VictoryScreen.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/utils/AchievementManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/utils/AchievementManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/utils/ConsoleCommandExecutor.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/utils/ConsoleCommandExecutor.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/utils/DevConsole.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/utils/DevConsole.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/utils/HighScoreManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/utils/HighScoreManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/utils/SkillManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/utils/SkillManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/utils/TextureManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/de/tum/cit/fop/maze/utils/TextureManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/desktop/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/desktop/build.gradle" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="fopws2526projectfop-xjzwescapecorps" type="f1a62948:ProjectNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="fopws2526projectfop-xjzwescapecorps" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="fopws2526projectfop-xjzwescapecorps" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+                <item name="other" type="c8890929:TasksNode$1" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="38zUQYc1lavWxTjuu26o5VzCI0T" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.fopws2526projectfop-xjzwescapecorps [run].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.fopws2526projectfop-xjzwescapecorps:desktop [:desktop:de.tum.cit.fop.maze.DesktopLauncher.main()].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/mac/Desktop/FoP项目-移动迷宫/1_fopws2526projectfop-xjzwescapecorps/fopws2526projectfop-xjzwescapecorps&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.project.gradle&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Gradle.fopws2526projectfop-xjzwescapecorps [run]">
+    <configuration name="run" type="Application" factoryName="Application">
+      <option name="ALTERNATIVE_JRE_PATH" value="17" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="de.tum.cit.fop.maze.DesktopLauncher" />
+      <module name="fopws2526projectfop-xjzwescapecorps.desktop.main" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/assets" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="fopws2526projectfop-xjzwescapecorps [run]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="run" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Gradle.fopws2526projectfop-xjzwescapecorps [run]" />
+      <item itemvalue="应用程序.run" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Gradle.fopws2526projectfop-xjzwescapecorps [run]" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="b76ed264-9d3f-4ea2-b666-810c11c99304" name="更改" comment="" />
+      <created>1769801878565</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1769801878565</updated>
+    </task>
+    <servers />
+  </component>
+</project>

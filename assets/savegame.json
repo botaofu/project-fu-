@@ -1,0 +1,10 @@
+{
+"mapFile": "level-1.properties",
+"playerX": 5,
+"playerY": 12,
+"lives": 2,
+"health": 80,
+"stamina": 100,
+"level": 1,
+"hasShield": true
+}

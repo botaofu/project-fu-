@@ -100,7 +100,7 @@ public class GameState {
         this.score = 0;
         this.timeElapsed = 0f;
         this.isPaused = false;
-        this. isGameOver = false;
+        this.isGameOver = false;
         this.isVictory = false;
     }
 }

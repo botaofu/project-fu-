@@ -13,10 +13,12 @@ import com.badlogic.gdx.scenes.scene2d.ui.Skin;
 import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
 import com.badlogic.gdx.scenes.scene2d.utils.TextureRegionDrawable;
 import de.tum.cit.fop.maze.game.InputHandler;
+import de.tum.cit.fop.maze.screens.DialogueScreen;
 import de.tum.cit.fop.maze.screens.GameOverScreen;
 import de.tum.cit.fop.maze.screens.GameScreen;
 import de.tum.cit.fop.maze.screens.MenuScreen;
 import de.tum.cit.fop.maze.screens.VictoryScreen;
+import de.tum.cit.fop.maze.utils.AudioManager;
 import de.tum.cit.fop.maze.utils.TextureManager;
 import games.spooky.gdx.nativefilechooser.NativeFileChooser;
 
@@ -74,6 +76,9 @@ public class MazeRunnerGame extends Game {
         inputHandler = new InputHandler();
         textureManager = new TextureManager();
         de.tum.cit.fop.maze.utils.AchievementManager.getInstance();
+
+        // Initialize audio manager and play menu music
+        AudioManager.getInstance().playMenuMusic();
 
         defaultTexture = createSimpleTexture();
 
@@ -195,6 +200,22 @@ public class MazeRunnerGame extends Game {
     }
 
     /**
+     * Switches to the dialogue screen before starting the game.
+     *
+     * @param mapFile The map file to load after dialogue
+     */
+    public void goToDialogue(String mapFile) {
+        currentMapFile = mapFile;
+        if (menuScreen != null) {
+            menuScreen.dispose();
+            menuScreen = null;
+        }
+
+        DialogueScreen dialogueScreen = new DialogueScreen(this, mapFile);
+        this.setScreen(dialogueScreen);
+    }
+
+    /**
      * Switches to the game screen.
      *
      * @param mapFile The map file to load
@@ -205,6 +226,9 @@ public class MazeRunnerGame extends Game {
             menuScreen.dispose();
             menuScreen = null;
         }
+
+        // Switch to game music
+        AudioManager.getInstance().playGameMusic();
 
         gameScreen = new GameScreen(this, mapFile);
         this.setScreen(gameScreen);
@@ -221,6 +245,10 @@ public class MazeRunnerGame extends Game {
             gameScreen = null;
         }
 
+        // Play game over sound and switch to menu music
+        AudioManager.getInstance().playGameOver();
+        AudioManager.getInstance().playMenuMusic();
+
         gameOverScreen = new GameOverScreen(this, score);
         this.setScreen(gameOverScreen);
     }
@@ -236,6 +264,10 @@ public class MazeRunnerGame extends Game {
             gameScreen.dispose();
             gameScreen = null;
         }
+
+        // Play victory sound and switch to menu music
+        AudioManager.getInstance().playVictory();
+        AudioManager.getInstance().playMenuMusic();
 
         victoryScreen = new VictoryScreen(this, score, time);
         this.setScreen(victoryScreen);
@@ -256,6 +288,9 @@ public class MazeRunnerGame extends Game {
         if (defaultTexture != null) {
             defaultTexture.dispose();
         }
+
+        // Dispose audio resources
+        AudioManager.getInstance().dispose();
     }
 
     // Getter methods

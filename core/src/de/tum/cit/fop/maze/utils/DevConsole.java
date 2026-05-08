@@ -16,22 +16,30 @@ public class DevConsole extends Window {
     private StringBuilder logContent = new StringBuilder();
 
     public DevConsole(Skin skin, GameController gameController) {
-        super("Developer Console", skin);
+        super("", skin); // 移除标题避免重叠
 
         this.executor = new ConsoleCommandExecutor(gameController, this);
 
         // 1. 设置窗口属性
-        this.setSize(600, 300);
+        this.setSize(650, 320);
         this.setModal(false);
         this.setMovable(true);
         this.setResizable(true);
         this.setVisible(false); // 默认隐藏
+        this.padTop(10); // 顶部留白
 
         // 2. 布局
         // 上半部分：日志显示区域
         historyLabel = new Label("", skin);
         historyLabel.setWrap(true);
         historyLabel.setAlignment(com.badlogic.gdx.utils.Align.topLeft);
+        
+        // 启用颜色标记支持 (libGDX markup)
+        Label.LabelStyle style = new Label.LabelStyle(historyLabel.getStyle());
+        historyLabel.setStyle(style);
+        
+        // 关键：启用markup颜色解析
+        historyLabel.getStyle().font.getData().markupEnabled = true;
 
         scrollPane = new ScrollPane(historyLabel, skin);
         scrollPane.setFadeScrollBars(false);
@@ -83,7 +91,18 @@ public class DevConsole extends Window {
     }
 
     public void log(String message) {
-        logContent.append(message).append("\n");
+        // 解析颜色标记 [COLOR] 转换为 libGDX 颜色标记
+        String coloredMsg = message
+            .replace("[CYAN]", "[#00FFFF]")
+            .replace("[GREEN]", "[#66FF66]")
+            .replace("[WHITE]", "[#FFFFFF]")
+            .replace("[RED]", "[#FF6666]")
+            .replace("[YELLOW]", "[#FFFF66]")
+            .replace("[OK]", "[#66FF66][OK][#FFFFFF]")
+            .replace("[ERR]", "[#FF6666][ERR][#FFFFFF]")
+            .replace("[INFO]", "[#66FFFF][INFO][#FFFFFF]");
+        
+        logContent.append(coloredMsg).append("\n");
         historyLabel.setText(logContent.toString());
         // 自动滚动到底部
         scrollPane.layout();

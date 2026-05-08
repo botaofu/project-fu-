@@ -74,6 +74,28 @@ public class SkillManager {
         return false;
     }
 
+    /**
+     * 【新增】重置所有技能
+     * 将所有技能等级归零，并将消耗的点数全部返还
+     */
+    public void resetSkills() {
+        int totalInvestedPoints = 0;
+
+        // 遍历所有技能类型
+        for (SkillType type : SkillType.values()) {
+            int lvl = getSkillLevel(type);
+            if (lvl > 0) {
+                totalInvestedPoints += lvl; // 假设每级消耗1点
+                prefs.putInteger("lvl_" + type.name(), 0); // 重置等级
+            }
+        }
+
+        // 返还点数
+        int currentPoints = getSkillPoints();
+        prefs.putInteger("skill_points", currentPoints + totalInvestedPoints);
+        prefs.flush();
+    }
+
     // --- 获取实际加成数值 ---
 
     public int getHealthBonus() {

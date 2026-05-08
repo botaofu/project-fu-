@@ -14,6 +14,7 @@ import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.badlogic.gdx.utils.Align;
 import com.badlogic.gdx.utils.viewport.ScreenViewport;
 import de.tum.cit.fop.maze.MazeRunnerGame;
+import de.tum.cit.fop.maze.utils.AudioManager;
 import de.tum.cit.fop.maze.utils.KeyBindings;
 
 public class SettingsScreen implements Screen {
@@ -61,6 +62,7 @@ public class SettingsScreen implements Screen {
         backBtn.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
+                AudioManager.playButtonClick();
                 game.goToMenu();
             }
         });
@@ -73,6 +75,7 @@ public class SettingsScreen implements Screen {
                 if (actionToRemap != null) {
                     // 如果按下了 ESC，取消改键 (除非正在改的就是 PAUSE)
                     if (keycode == Input.Keys.ESCAPE && !actionToRemap.equals(KeyBindings.PAUSE)) {
+                        AudioManager.playButtonClick();
                         cancelRemap();
                         return true;
                     }
@@ -104,6 +107,7 @@ public class SettingsScreen implements Screen {
         keyBtn.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
+                AudioManager.playButtonClick();
                 if (actionToRemap == null) {
                     actionToRemap = actionName;
                     activeRemapButton = keyBtn;

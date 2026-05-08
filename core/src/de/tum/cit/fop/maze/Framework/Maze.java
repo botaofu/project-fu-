@@ -49,6 +49,7 @@ public class Maze {
 
         int tile = getTile(x, y);
 
+        // 只有墙体(0)不可通行，未定义格子(-1)视为可通行地板
         return tile != 0;
     }
 }

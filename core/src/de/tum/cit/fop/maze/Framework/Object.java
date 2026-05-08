@@ -18,17 +18,6 @@ public abstract class Object {
 
     public void update(float delta) {
     }
-    public void render(SpriteBatch batch, float pixelsPerUnit) {
-        if (texture != null) {
-            batch.draw(
-                    texture,
-                    gridPosition. x * pixelsPerUnit,
-                    gridPosition.y * pixelsPerUnit,
-                    width * pixelsPerUnit / 16,
-                    height * pixelsPerUnit / 16
-            );
-        }
-    }
 
     public Vector2 getGridPosition() {
         return gridPosition;
@@ -38,8 +27,11 @@ public abstract class Object {
         this.gridPosition. set(x, y);
     }
     public boolean collidesWith(Object other) {
-        return gridPosition.x == other.gridPosition.x &&
-                gridPosition.y == other.gridPosition.y;
+        int x1 = (int)Math.floor(this.gridPosition.x);
+        int y1 = (int)Math.floor(this.gridPosition.y);
+        int x2 = (int)Math.floor(other.gridPosition.x);
+        int y2 = (int)Math.floor(other.gridPosition.y);
+        return x1 == x2 && y1 == y2;
     }
 
     public float getWidth() {

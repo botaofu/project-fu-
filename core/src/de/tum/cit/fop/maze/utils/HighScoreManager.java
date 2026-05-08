@@ -34,16 +34,18 @@ public class HighScoreManager {
 
     // 添加分数
     public static void addScore(int score, int wave) {
+        Gdx.app.log("HighScoreManager", "Adding score: " + score + ", wave: " + wave);
         List<ScoreEntry> scores = getHighScores();
         scores.add(new ScoreEntry(score, wave));
 
         // 排序并保留前 10
         Collections.sort(scores);
         if (scores.size() > MAX_SCORES) {
-            scores = scores.subList(0, MAX_SCORES);
+            scores = new ArrayList<>(scores.subList(0, MAX_SCORES));
         }
 
         saveScores(scores);
+        Gdx.app.log("HighScoreManager", "Scores saved, total: " + scores.size());
     }
 
     // 获取分数列表
